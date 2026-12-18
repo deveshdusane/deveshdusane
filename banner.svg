@@ -232,7 +232,7 @@
   <animate attributeName="width" values="0.0;12.6;25.3;37.9;50.6;63.2;75.9;88.5;101.1;113.8;126.4;139.1;151.7;164.4;177.0;189.6;202.3;214.9;227.6;240.2;252.9;265.5;278.1;278.1;0;0" keyTimes="0.0;0.00369;0.00739;0.01108;0.01477;0.01847;0.02216;0.02585;0.02955;0.03324;0.03693;0.04063;0.04432;0.04801;0.0517;0.0554;0.05909;0.06278;0.06648;0.07017;0.07386;0.07756;0.08125;0.23438;0.23538;1" dur="16.0s" begin="0.0s" calcMode="discrete" repeatCount="indefinite"/>
 </rect></clipPath>
 <g clip-path="url(#rc0d)"><text x="98" y="300" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="21" font-weight="bold"
- fill="#e6f1f5" textLength="278.1" lengthAdjust="spacingAndGlyphs" letter-spacing="0">GENERATIVE AI ENGINEER</text></g>
+ fill="#e6f1f5" textLength="278.1" lengthAdjust="spacingAndGlyphs" letter-spacing="0">GENERATIVE AI DEVELOPER</text></g>
 <rect x="98" y="280.1" width="10.5" height="25.2" fill="#52b9c3" opacity="0">
   <animate attributeName="x" values="98.0;110.6;123.3;135.9;148.6;161.2;173.9;186.5;199.1;211.8;224.4;237.1;249.7;262.4;275.0;287.6;300.3;312.9;325.6;338.2;350.9;363.5;376.1;376.1" keyTimes="0.0;0.00369;0.00739;0.01108;0.01477;0.01847;0.02216;0.02585;0.02955;0.03324;0.03693;0.04063;0.04432;0.04801;0.0517;0.0554;0.05909;0.06278;0.06648;0.07017;0.07386;0.07756;0.08125;1" dur="16.0s" begin="0.0s" calcMode="discrete" repeatCount="indefinite"/>
   <animate attributeName="opacity" values="0;1;1;0;1;1;0;1;1;0;0" keyTimes="0;.001;.08;.11;.14;.17;.2;.23;.235;.24;1" dur="16.0s" begin="0.0s" calcMode="discrete" repeatCount="indefinite"/>
@@ -297,22 +297,22 @@
 <g class="pill" style="animation-delay:2.32s">
   <rect class="pillbg" x="375" y="412" width="81" height="34" rx="17" fill="rgba(59,130,246,0.13)" stroke="rgba(82,185,195,0.45)" stroke-width="1"/>
   <circle cx="392" cy="429" r="4" fill="#ffab70"/>
-  <text x="404" y="434" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#e6f1f5">Python</text>
+  <text x="404" y="434" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#e6f1f5">Tool Calling</text>
 </g>
 <g class="pill" style="animation-delay:2.46s">
   <rect class="pillbg" x="468" y="412" width="113" height="34" rx="17" fill="rgba(59,130,246,0.13)" stroke="rgba(82,185,195,0.45)" stroke-width="1"/>
   <circle cx="485" cy="429" r="4" fill="#7fd3db"/>
-  <text x="497" y="434" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#e6f1f5">TypeScript</text>
+  <text x="497" y="434" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#e6f1f5">Structured Outputs</text>
 </g>
 <g class="pill" style="animation-delay:2.6s">
   <rect class="pillbg" x="64" y="456" width="89" height="34" rx="17" fill="rgba(59,130,246,0.13)" stroke="rgba(82,185,195,0.45)" stroke-width="1"/>
   <circle cx="81" cy="473" r="4" fill="#52b9c3"/>
-  <text x="93" y="478" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#e6f1f5">Node.js</text>
+  <text x="93" y="478" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#e6f1f5">REST APIs</text>
 </g>
 <g class="pill" style="animation-delay:2.74s">
   <rect class="pillbg" x="165" y="456" width="97" height="34" rx="17" fill="rgba(59,130,246,0.13)" stroke="rgba(82,185,195,0.45)" stroke-width="1"/>
   <circle cx="182" cy="473" r="4" fill="#3b82f6"/>
-  <text x="194" y="478" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#e6f1f5">Electron</text>
+  <text x="194" y="478" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#e6f1f5">ADB + OCR</text>
 </g>
 <g class="pill" style="animation-delay:2.88s">
   <rect class="pillbg" x="274" y="456" width="113" height="34" rx="17" fill="rgba(59,130,246,0.13)" stroke="rgba(82,185,195,0.45)" stroke-width="1"/>
