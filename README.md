@@ -1,86 +1,61 @@
-<!-- Animated GitHub Profile: Devesh Dusane (@deveshdusane)
-     Files in the ROOT of the deveshdusane/deveshdusane repo:
-       README.md, banner.svg, banner-light.svg, lanyard.svg, stats.svg, langs.svg, trophies.svg
-     plus .github/workflows/github-snake.yml (writes the `output` branch).
-     If you edit an SVG, bump every ?v=4 below to ?v=4 to bust GitHub's image cache. -->
+<!-- Animated GitHub Profile: Devesh Dusane (@deveshdusane) -->
 
 <div align="center">
 
-<!-- Animated hero banner, auto-switches with dark/light mode -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner.svg?v=4">
-  <source media="(prefers-color-scheme: light)" srcset="banner-light.svg?v=4">
-  <img src="banner.svg?v=4" alt="Devesh Dusane, Generative AI Engineer" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="banner.svg?v=5">
+  <source media="(prefers-color-scheme: light)" srcset="banner-light.svg?v=5">
+  <img src="banner.svg?v=5" alt="Devesh Dusane, Generative AI and Agentic AI Developer" width="100%">
 </picture>
 
 <br><br>
 
-<!-- Swinging ID badge -->
-<img src="lanyard.svg?v=4" alt="Devesh Dusane ID badge" width="330">
+<img src="lanyard.svg?v=5" alt="Devesh Dusane profile badge" width="330">
 
 <br>
 
-<!-- Profile views + quick badges -->
 <p>
   <img src="https://komarev.com/ghpvc/?username=deveshdusane&style=for-the-badge&color=52b9c3&label=PROFILE+VIEWS" alt="Profile views">
-  <img src="https://img.shields.io/badge/Focus-Generative%20AI%20Engineer-3b82f6?style=for-the-badge" alt="Focus">
+  <img src="https://img.shields.io/badge/Focus-GenAI%20%26%20Agentic%20AI-3b82f6?style=for-the-badge" alt="Focus">
   <img src="https://img.shields.io/badge/Based%20in-Ahmedabad%2C%20India-52b9c3?style=for-the-badge" alt="Location">
 </p>
 
-<br>
-
-<!-- Local animated stat cards (no rate-limited third-party services) -->
-<img src="stats.svg?v=4" alt="GitHub stats" width="480">
-<img src="langs.svg?v=4" alt="Most used languages" width="480">
-
-<br><br>
-
-<img src="trophies.svg?v=4" alt="Trophy cabinet" width="720">
-
 </div>
 
-<br>
+## About
 
-## 🚀 Featured Projects
+I build Generative AI applications, tool-using agent workflows and automation tools. At Funcell Games, my official designation is **Game Developer** and my current work is in the AI Creative team, where I build internal products for creative production, ad operations and Android QA.
 
-| Project | What it solves | Built with |
+My work covers LLM/API integration, prompt validation, structured outputs, MCP, tool calling, human approval controls, cost guardrails, testing and debugging. I use AI coding assistants as implementation support while taking ownership of solution design, workflow logic, integrations and delivery.
+
+## Featured AI work
+
+| Project | What it does | Status |
 |---|---|---|
-| [🤖 TestMate AI](https://github.com/deveshdusane/testmate-ai) | QA companion for testing game APKs faster: drop an APK, get a static audit (SDKs, permissions, security), a live ADB performance timeline, OCR screen checks and a test report | `Electron` `Node.js` `ADB` `OCR` |
-| [🧩 Match-3 Saga](https://github.com/deveshdusane/Match-3-Saga) | Full match-3 puzzle game with data-driven levels and goals, so new levels need no code | `Unity` `C#` |
-| [☕ Hotel Management API](https://github.com/deveshdusane/Spring-Projects/tree/master/hotelmanagement) | REST API for rooms, floors, customers and bookings, with rules that block overbooking | `Java` `Spring Boot` `JPA` |
+| **AdForge** | Internal generative-AI ad platform for multi-clip creative production, prompt validation/repair, dubbing and playable-ad workflows across 16 ad networks. | Production at Funcell Games |
+| **Claude Agent Skills** | Five structured skills for ad scripting, clip planning, batch preparation, cost review and final editing, with human approval before paid generation. | Used by the team |
+| [**TestMate AI**](https://github.com/deveshdusane/testmate-ai) | Electron desktop app for Android QA with USB/wireless ADB, APK analysis, logcat, OCR narrative checks and text-overflow detection. | Shipped to internal QA testers |
+| **Game Text Translator** | Internal game-text translation workflow built for the QA team. | Internal tool |
+| **Funcell Creative Studio agents** | Script-analysis and ad-ideation agent workflows for the internal creative platform. | In development |
 
-<br>
+## Software foundations
 
-<div align="center">
+- **GenAI and agent workflows:** LLM API integration, prompt engineering, agent workflow design, structured outputs, MCP, tool calling, human-in-the-loop approvals and cost guardrails.
+- **Software development:** Java, OOP, Spring Boot, Spring MVC, REST APIs, SQL, Git/GitHub, debugging and testing.
+- **Project technologies:** Next.js, React, TypeScript, Electron, Node.js, PostgreSQL, Redis, BullMQ, Remotion, ffmpeg, Docker, ADB and Tesseract OCR.
+- **Currently learning:** Python and deeper LLM application engineering fundamentals.
 
-## 📈 Contribution Activity
+## Earlier work
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=deveshdusane&bg_color=050e17&color=b4c6d4&line=52b9c3&point=3b82f6&area=true&area_color=1d4ed8&hide_border=true&radius=14" alt="Contribution activity graph" width="94%">
+- [Hotel Management API](https://github.com/deveshdusane/Spring-Projects/tree/master/hotelmanagement) — Java and Spring Boot REST API.
+- [Spring Projects](https://github.com/deveshdusane/Spring-Projects)
+- [Java Projects](https://github.com/deveshdusane/Java-Project)
 
-<br><br>
+## Connect
 
-## 🐍 Contribution Snake
+- [Portfolio](https://deveshdusane.vercel.app)
+- [LinkedIn](https://www.linkedin.com/in/devesh-dusane-bb4531249)
+- [GitHub](https://github.com/deveshdusane)
+- Email: deveshdusane88@gmail.com
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/deveshdusane/deveshdusane/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/deveshdusane/deveshdusane/output/github-snake.svg">
-  <img src="https://raw.githubusercontent.com/deveshdusane/deveshdusane/output/github-snake-dark.svg" alt="Contribution snake" width="94%">
-</picture>
-
-<br><br>
-
-## 🤝 Let's Connect
-
-<p>
-  <a href="https://www.linkedin.com/in/devesh-dusane-bb4531249"><img src="https://img.shields.io/badge/LinkedIn-Devesh%20Dusane-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://myportfolio-lac-nu.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-3b82f6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="https://deveshdusane.itch.io"><img src="https://img.shields.io/badge/itch.io-Play%20My%20Games-fa5c5c?style=for-the-badge&logo=itchdotio&logoColor=white" alt="itch.io"></a>
-  <a href="mailto:devesh@funcellgames.com"><img src="https://img.shields.io/badge/Email-devesh%40funcellgames.com-52b9c3?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/deveshdusane"><img src="https://img.shields.io/badge/GitHub-deveshdusane-24292f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-</p>
-
-<br>
-
-<sub>🤖 <i>Building AI That Does Real Work</i> · thanks for stopping by! ✨</sub>
-
-</div>
+<sub>Building AI that does real work.</sub>
