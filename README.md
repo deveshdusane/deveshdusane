@@ -10,7 +10,6 @@
 
 <br><br>
 
-<img src="lanyard.svg?v=5" alt="Devesh Dusane profile badge" width="330">
 
 <br>
 
